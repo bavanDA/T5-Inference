@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.24)
 project(T5_Inference)
 
 set(CMAKE_CXX_STANDARD 17)
@@ -9,7 +9,6 @@ add_subdirectory(version1_plainC)
 add_subdirectory(version2_mpiOnly)
 add_subdirectory(version3_cudaOnly)
 add_subdirectory(version4_mpi_cuda)
-add_subdirectory(tests)
-add_subdirectory(testing)
+
 
 

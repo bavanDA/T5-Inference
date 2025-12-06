@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 3.24)
 
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(SENTENCEPIECE QUIET sentencepiece)
@@ -11,8 +11,8 @@ endif()
 add_library(t5_common STATIC
     ${CMAKE_CURRENT_SOURCE_DIR}/src/tokenizer.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/weight_loader.cpp
-    ${CMAKE_CURRENT_SOURCE_DIR}/src/linear.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/feedforward.cpp
+    ${CMAKE_CURRENT_SOURCE_DIR}/src/linear.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/block.cpp
     ${CMAKE_CURRENT_SOURCE_DIR}/src/stack.cpp
 )
